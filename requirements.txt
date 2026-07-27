@@ -1,0 +1,5 @@
+discord.py
+openai
+pandas
+python-dotenv
+scikit-surprise
